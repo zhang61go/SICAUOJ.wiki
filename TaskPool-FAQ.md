@@ -50,6 +50,8 @@ add these code after `protocolMapping`:
 </bindings>
 ```
 
+Finally, you should stop your node services, modify two config files, add `<security mode="None" />` after `<binding name="WSHttpBinding_ITaskPool">`.
+
 ### Limit Request IP Address:
 If you want to limit client IPs, you can add follow code as `system.webServer` node:
 
