@@ -62,10 +62,10 @@ If you want to limit client IPs, you can add follow code as `system.webServer` n
 </security>
 ```
 
-* Request fail or too busy:
+### Request fail or too busy:
 Please test the network reliability between nodes and middleware. If middleware has reported too busy, please evaluate your nodes heartbeat pack number, or there are too many nodes to connect a weak middleware server, you need to upgrade your middleware server's hardwares or just turn off unnecessary nodes(shut down nodes' operating system).
 
-* Performance Requirements for TaskPool
+### Performance Requirements for TaskPool
 Performance requirement should base on the number of nodes. If you just have one node here, you can install WebApp, TaskPool and Node Services all in one server. But if you have many nodes, you need to spread the pressure across multiple TaskPool.
 
 Each node will request TaskPool about 20~25 times/minute at spare time(it has no relationship to max task number), up to 60~120 times/minute when busy(depend on server's performance).
