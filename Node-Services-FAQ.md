@@ -14,11 +14,11 @@ If threads meet fatal errors, this task will be removed from tasks list. This pr
 ### Language Supports
 You should keep compiler or interpreter at the same path on every node server! Before you enable a new language, you should ensure all nodes have configured.
 
-* Node services closed
+### Node services closed
 Node services won't close by oneself unless middleware let it crash. If your node services are closed, there might have ran a node has the same identifier. Just modify the new node services' name.
 
 If you just stopped the node services, you should make it cool within next 1 minute.
 
-* I can't manage my node via WebApp
+### I can't manage my node via WebApp
 
 You might type any `.` into service names.
