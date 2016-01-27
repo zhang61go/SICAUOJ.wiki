@@ -1,17 +1,17 @@
-Node Services FAQ
+# Node Services FAQ
 
-* Deploy Nodes and Middleware to difference network:
+### Deploy Nodes and Middleware to difference network:
 See http://prpr.pro/?go=d644f.
 
-* Work Directory Setting
+### Work Directory Setting
 You should set a directory for node services. You'd better add `\` after a path.
 
-* Middleware fails
+### Middleware fails
 The information will be still try to send to middleware, and threads will be blocked till the middleware is ready.
 
 If threads meet fatal errors, this task will be removed from tasks list. This problem might cased by mistake work directory or a missing files.
 
-* Language Supports
+### Language Supports
 You should keep compiler or interpreter at the same path on every node server! Before you enable a new language, you should ensure all nodes have configured.
 
 * Node services closed
