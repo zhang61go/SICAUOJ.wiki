@@ -18,6 +18,12 @@ Customized by WingStudio, a studio of Information and Engineering Institute. Thi
 
 # Change Log
 
+## Version 2.1.3
+1. For more information about node, add some new properties into node class.
+1. IP will be compared before access into node list.
+1. Language packs' translation fixs.
+1. UI fixs.
+
 ## Version 2.1.2
 1. Improve the efficiency of using WCF requests and reduce the 50% request to reduce pressure on middleware.
 1. Dealing with the WCF service too busy errors cause the nodes to crash.
